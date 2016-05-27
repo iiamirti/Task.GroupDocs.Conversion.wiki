@@ -10,4 +10,4 @@ Kindly make sure you have the following software's install and running on your m
 Follow the following steps to run this application on your local machine:
 
 Step # 1: Unzip the Downloaded/Sync Repo on your local machine. You will receive a folder as attached in the image below:
-![Step # 1](https://drive.google.com/open?id=0B4ygVK4jDKNMZV9pT0llY2ZTRXc)
+![Step # 1](https://736706dead2e4183dc13ce58b54cfbbc782e0df1.googledrive.com/secure/AKsY0eW36nPlf0cJM-dCDdGylf9dduQmC8CI9QdDKhseLTwyfzG-x_v19mThahXSVZsvdPppAwiwamkTx60YKt_NNT2uGCDow5liFd8jFu-z6eoIRZmyFZvn2FoEyv6fJXYbiHDHT-DatTuiZrjyNcd-QcO37w0ETgPrfveuczgmEgKApOR6a6ov8XRkyqwOUt0eM0VPfAJbm77G0Ua-cAe30AyT3yvl7kkNNUEnKQuFpvt1u6FpcIjFFzxr6A4OeJ6yEeTSnaxXfEDldrWb2LQx8QaPVuIFwBkg0FMkqWw9-fYFq5lqp9dNBLGagMKeS85UNF_qXtEgzhbZVok2NbZQEyN8WlsDBD2NspdWXcJAb01SnHXj9rWsX4WisRPLwto3ZsbBV7j-qXbxJ46RpAOx1H3xct6pGg0P9WLQk46E_LlDS_54OikOCCPw6-YZSQJjXVuqtgb8uzBYql0JnEXR2CA_hmpGSB7oHhN-XG_wxtUKwXsdMrJbScyoXBivdQYXPnDlUyMVE2tuUZyMTNJ0OT0KDt_Vr7WNAQz8osHOE--J7fUUlwgSJqxHRdzbZXXzmQx1WpdOFhXeECQWms0OSzoNOTzRlCirEzouUHMQ3yaR7DQ0Tz4=/host/0B4ygVK4jDKNMOHJyeTh1ME9BOEk/1.png)
