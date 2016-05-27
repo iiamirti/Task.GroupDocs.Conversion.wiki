@@ -39,7 +39,7 @@ Step # 5: Your placed files for conversion or Your Input Files will be automatic
 
 **AFTER CONVERSION**
 
-[Screenshot: OUTPUT DIRECTORY](https://googledrive.com/host/0B4ygVK4jDKNMcUJma1EwQkttbDQ)
+[Screenshot: OUTPUT DETECTED AFTER GENERATING BY GROUPDOCS.CONVERSION API](https://googledrive.com/host/0B4ygVK4jDKNMcUJma1EwQkttbDQ)
 
 Output Directory: **[YourProjectAddress]\Task.GroupDocs.Conversion\Task\OutputDir**
 
