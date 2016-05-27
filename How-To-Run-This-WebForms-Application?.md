@@ -9,5 +9,9 @@ Kindly make sure you have the following software's install and running on your m
 
 Follow the following steps to run this application on your local machine:
 
-Step # 1: Unzip the Downloaded/Sync Repo on your local machine. You will receive a folder as attached in the image below:
+Step # 1: Download the ZIP Document and Unzip the Downloaded File on your local machine. You will receive a folder as attached in the image below:
 ![Step # 1](https://736706dead2e4183dc13ce58b54cfbbc782e0df1.googledrive.com/secure/AKsY0eW36nPlf0cJM-dCDdGylf9dduQmC8CI9QdDKhseLTwyfzG-x_v19mThahXSVZsvdPppAwiwamkTx60YKt_NNT2uGCDow5liFd8jFu-z6eoIRZmyFZvn2FoEyv6fJXYbiHDHT-DatTuiZrjyNcd-QcO37w0ETgPrfveuczgmEgKApOR6a6ov8XRkyqwOUt0eM0VPfAJbm77G0Ua-cAe30AyT3yvl7kkNNUEnKQuFpvt1u6FpcIjFFzxr6A4OeJ6yEeTSnaxXfEDldrWb2LQx8QaPVuIFwBkg0FMkqWw9-fYFq5lqp9dNBLGagMKeS85UNF_qXtEgzhbZVok2NbZQEyN8WlsDBD2NspdWXcJAb01SnHXj9rWsX4WisRPLwto3ZsbBV7j-qXbxJ46RpAOx1H3xct6pGg0P9WLQk46E_LlDS_54OikOCCPw6-YZSQJjXVuqtgb8uzBYql0JnEXR2CA_hmpGSB7oHhN-XG_wxtUKwXsdMrJbScyoXBivdQYXPnDlUyMVE2tuUZyMTNJ0OT0KDt_Vr7WNAQz8osHOE--J7fUUlwgSJqxHRdzbZXXzmQx1WpdOFhXeECQWms0OSzoNOTzRlCirEzouUHMQ3yaR7DQ0Tz4=/host/0B4ygVK4jDKNMOHJyeTh1ME9BOEk/1.png)
+
+Step # 2: After Unzipping the Downloaded File open the Solution File in Microsoft Visual Studio. As this project is built in VS 2015 open the solution file as highlighted in the VS 2015. ![Step # 2](https://083d445d2a5aae27c029c68d163a5a5371e92fac.googledrive.com/secure/AKsY0eWP2ugAHiFiKPw5vYSUxgps0cdPEA6lr6aifz2gROz4Luc_eDEcm72xKq3Jkrk2TxGEBVHSQIkrLC_esqkC2nVfziYHjx_kPeuJ-CO83h8CMgbkyOa2pQ7Drk0pI7fw7XbXKHExLbh8D6I9i1HPIqfn8KboK0tWgBY8DiR7G-OX5bxNloqFrw42ptnZ8lvUxJDTBvQZcoJO779_OysKzFq-jNbijOhCvZB5TTsh1LtXBlccpQsNk0npITfse263Mm3wJAhRFsxbzpKQMrazYCY1FNnjo9_XdPm-SfafqIf5tdLbmK2souJg4Lf_vHgzBD-awiobG4XQGzxPK3DTA_S0eYdn0qe78Z2TgC0GRfc1vSya1Twi3hAiaP6i3Fr04FPFvx5lIdJh8-I-ctiNEqGmLyK6i7vE_l1hdT5BByp7DSNYTfI7DUr0310_YS7RqRqdDHdgdHHjY_GDfJKZamjGGMIFjCazYg3SgHNIkxpUzI94zf7D9_v08pK7BPD5VzJLjaMTTXxC86q52dXCZw8LoivP2WRS4ub-25BgAbH0M9S29oHxlVkA6aJX1E4PkcO4RjnpNp3ebLRSHVoSkOgvzz-yXGm3CYMsW0PWdFGV8Qyd87U=/host/0B4ygVK4jDKNMRTgtb2o2ejdaMUE)
+
+Step # 3: Restore the Nuget Packages
